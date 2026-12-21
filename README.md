@@ -5,7 +5,7 @@
 - Fuente y más información: https://loiolo.io/
 - [Instrucciones de instalación](https://espatv.github.io/loiolink/instalar.html)
 
-## Verificación de integridad loiolink v0.4.1:
-- Tamaño: 1,279,099 bytes (1.22 MB)
-- MD5: ba727df347fa35d0ecf06dbdd6c2ac0b
-- SHA-256: 7bca1360e4718f77ae0e90325cc6936b856e6e72e084fecf34a7bcceb02d25f0
+## Verificación de integridad loiolink v2.0.0:
+- Tamaño: 1,343,730 bytes (1.28 MB)
+- MD5: ee9004104990140119ced4385dc06650
+- SHA-256: 9ee7a8f2a3275eaf829ac0b0618b5f7bfab79bca445b86536b877aa73eb5b8e8
